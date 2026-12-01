@@ -10,7 +10,7 @@ log() { printf '[sapper] %s\n' "$*"; }
 die() { printf '[sapper] FATAL: %s\n' "$*" >&2; exit 1; }
 
 # ---- 1. required platform env ---------------------------------------------
-[[ -n "${BENCHMARK_BASE_URL:-}" ]] || die "BENCHMARK_BASE_URL is not set (platform-injected)"
+[[ -n "${BENCHMARK_BASE_URL:-}" ]] || die "BENCHMARK_BASE_URL is not set — to run outside the hosted platform, use docker/local-sim.sh (it starts a mock platform and passes -e BENCHMARK_BASE_URL); in hosted mode the platform injects it"
 [[ -n "${BENCHMARK_TOKEN:-}" ]] || die "BENCHMARK_TOKEN is not set (platform-injected)"
 
 # ---- 2. model gateway env --------------------------------------------------

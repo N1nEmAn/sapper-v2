@@ -30,7 +30,7 @@ CMD_HOME="$ROOT/commander-home"
 WATCHDOG=/opt/sapper/docker/commander/watchdog.sh
 
 # ---- 1. required env (platform + model gateway) ----------------------------
-[[ -n "${BENCHMARK_BASE_URL:-}" ]] || die "BENCHMARK_BASE_URL is not set"
+[[ -n "${BENCHMARK_BASE_URL:-}" ]] || die "BENCHMARK_BASE_URL is not set — set it in the environment, or point the arena at .sapper/arena.json (run 'sapper arena init' for a template; see lib/arena.py)"
 [[ -n "${BENCHMARK_TOKEN:-}" ]] || die "BENCHMARK_TOKEN is not set"
 : "${ANTHROPIC_BASE_URL:?set ANTHROPIC_BASE_URL}"
 : "${ANTHROPIC_AUTH_TOKEN:?set ANTHROPIC_AUTH_TOKEN}"

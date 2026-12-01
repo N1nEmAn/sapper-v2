@@ -12,7 +12,7 @@ set -uo pipefail
 log() { printf '[sapper-tmux] %s\n' "$*"; }
 die() { printf '[sapper-tmux] FATAL: %s\n' "$*" >&2; exit 1; }
 
-[[ -n "${BENCHMARK_BASE_URL:-}" ]] || die "BENCHMARK_BASE_URL is not set"
+[[ -n "${BENCHMARK_BASE_URL:-}" ]] || die "BENCHMARK_BASE_URL is not set — in hosted mode the platform injects it; see docker/ENV.md for the hosted-mode env checklist"
 [[ -n "${BENCHMARK_TOKEN:-}" ]] || die "BENCHMARK_TOKEN is not set"
 : "${ANTHROPIC_BASE_URL:?set ANTHROPIC_BASE_URL}"
 : "${ANTHROPIC_AUTH_TOKEN:?set ANTHROPIC_AUTH_TOKEN}"
