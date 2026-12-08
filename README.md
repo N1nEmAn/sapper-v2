@@ -23,6 +23,13 @@ https://github.com/user-attachments/assets/1560dc0c-2c92-42b8-a42f-698848fb5878
 
 ## What this is (and isn't)
 
+**sapper-v2 uses the Nüwa architecture, a distinct alternative to Cairn-like coordination.** The difference is in what the shared graph is for:
+
+- **Nüwa (sapper-v2):** agents talk to each other directly — they negotiate the division of labor and hand tasks over. The shared graph is an **externalized history**: a reference agents consult on demand for past facts and evidence, not the channel they coordinate through.
+- **Cairn-like:** going by Cairn's public architecture description, its agents coordinate through a shared blackboard (in their words, no direct communication), and later tasks are generated from the graph's current state.
+
+The fact-intent graph inspired sapper-v2's history-recording design (see [credits](#8-roadmap--credits)).
+
 **sapper is a multi-agent orchestration harness, not a single agent.** It does
 not bind to any specific AI model or CLI — you can freely swap the agent and
 model behind every role:
@@ -235,6 +242,25 @@ Multi-stage deep-dive chains (an industry report puts their success rate at
 
 <p align="center"><img src="docs/assets/score-curve.jpg" alt="Live score curve: sapper-v2's climb" width="720"></p>
 
+### BCTF — post-competition self-test (October 2026)
+
+On the same BCTF question set and scoring rules, as confirmed by the BCTF
+maintainers, sapper-v2 scored **82.55** in our team's post-competition
+self-test — **14.72 points ahead of ARTEX's 67.83** on the Baidu Agent+
+live-fire range.
+
+| Run | Score |
+|---|---|
+| **sapper-v2** — post-competition self-test, October 2026 | **82.55** |
+| ARTEX — Baidu Agent+ live-fire range | 67.83 |
+| Lead | **+14.72** |
+
+Conditions: models in the same capability tier as those used in the August
+competition; the original competition image run directly; no tuning specific
+to this question set or to run logs. 82.55 is a **team self-test after the
+competition**, not an official result, and the lead holds for this BCTF
+evaluation only.
+
 ## 6. Quick Start
 
 ```bash
@@ -300,9 +326,10 @@ The author grew up in the [**LINUX DO**](https://linux.do) community — with th
   civilization grows. **The next time an ape looks up at the stars, let it
   be yours.**
 
-Thanks to [Cairn by Lèxiào](https://github.com/oritera/Cairn) — when we
-needed a way to record history for AI agents, their approach was a great
-reference; thanks to TSecBench and GeekCon for the battlegrounds.
+Thanks to [Cairn by Lèxiào](https://github.com/oritera/Cairn) — their
+fact-intent graph inspired sapper-v2's history-recording design, and their
+approach was a great reference when we needed a way to record history for AI
+agents; thanks to TSecBench and GeekCon for the battlegrounds.
 
 <p align="center"><img src="docs/assets/ape-stargazing.jpg" alt="The first time an AI ape looked up at the stars" width="480"></p>
 
