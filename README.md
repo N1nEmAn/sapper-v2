@@ -28,6 +28,8 @@ https://github.com/user-attachments/assets/1560dc0c-2c92-42b8-a42f-698848fb5878
 - **Nüwa (sapper-v2):** agents talk to each other directly — they negotiate the division of labor and hand tasks over. The shared graph is an **externalized history**: a reference agents consult on demand for past facts and evidence, not the channel they coordinate through.
 - **Cairn-like:** going by Cairn's public architecture description, its agents coordinate through a shared blackboard (in their words, no direct communication), and later tasks are generated from the graph's current state.
 
+This also means **the shared graph can be swapped out for a different memory store**: since coordination happens through agents talking directly and the graph only keeps history, replacing the storage leaves communication and the division of labor untouched. The fact-intent graph is simply how we record things today, and may well not be the best — **you are welcome to try different ways of recording and improve on it**: a vector database, a relational database, or a few plain-text handover notes are all worth trying.
+
 The fact-intent graph inspired sapper-v2's history-recording design (see [credits](#8-roadmap--credits)).
 
 **sapper is a multi-agent orchestration harness, not a single agent.** It does
