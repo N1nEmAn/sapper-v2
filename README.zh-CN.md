@@ -23,6 +23,13 @@ https://github.com/user-attachments/assets/f300280a-4597-40a3-b036-8f235fbee00e
 
 ## 先说清楚：这是什么
 
+**sapper-v2 采用女娲架构，独立于 Cairn-like 的协调方式。**区别在于共享图在两种架构里各自做什么：
+
+- **女娲（sapper-v2）**：智能体之间直接交流——商定分工、交接任务。共享图是**外置的历史**：智能体按需查阅过去的事实与证据，它不是用来协调的通道。
+- **Cairn-like**：按 Cairn 的公开架构说明，它的智能体通过共享黑板协调（原话是"无直接通信"），后续任务从图的当前状态产生。
+
+事实意图图启发了 sapper-v2 的历史记录设计（见[致谢](#八路线图与致谢)）。
+
 **sapper 是一个多 Agent 调度机制（harness），不是一个 Agent。** 它不绑定任何特定的 AI 模型或 CLI——你可以随意替换每个角色背后的 Agent 和模型：
 
 | 可以换什么 | 怎么换 | 举例 |
@@ -155,6 +162,18 @@ nvwabase status                          # 看板与可干前沿
 
 <p align="center"><img src="docs/assets/score-curve.jpg" alt="实时分数曲线：sapper-v2 的爬升轨迹" width="720"></p>
 
+### BCTF 评测——赛后团队自测（2026 年 10 月）
+
+经 BCTF 项目维护者确认，按同一 BCTF 题集和计分规则，sapper-v2 在 2026 年 10 月的赛后团队自测中取得 **82.55 分**，高于 ARTEX 在百度 Agent+ 实战靶场取得的 **67.83 分**，领先 **14.72 分**。
+
+| 运行 | 分数 |
+|---|---|
+| **sapper-v2**——赛后团队自测，2026 年 10 月 | **82.55** |
+| ARTEX——百度 Agent+ 实战靶场 | 67.83 |
+| 领先 | **+14.72** |
+
+测试条件：使用与 8 月比赛时同一能力档次的模型，直接运行原比赛镜像，配置未经针对该题集或运行日志的专项调试。82.55 为**赛后团队自测**成绩，非比赛正式成绩；领先结论仅限本次 BCTF 评测。
+
 ## 六、快速开始
 
 ```bash
@@ -206,7 +225,7 @@ docker load < sapper-v18-mixed.tar.gz
 - **示踪剂共建**：去中心化签名 / 多通道冗余标记 / 防守方零密钥验证——欢迎 issue 讨论
 - **更多场景**：女娲基座不限于渗透。办公、研究、任何长周期协作场景，都值得在其上迭代——**接下来的仰望，由各位完成。**
 
-致谢：感谢 [淚笑的 Cairn](https://github.com/oritera/Cairn)——在"怎么给 AI 记历史"这个问题上，他们的做法给了我们很好的启发；感谢 TSecBench 与 GeekCon 提供的战场。
+致谢：感谢 [淚笑的 Cairn](https://github.com/oritera/Cairn)——事实意图图启发了 sapper-v2 的历史记录设计，在"怎么给 AI 记历史"这个问题上，他们的做法给了我们很好的启发；感谢 TSecBench 与 GeekCon 提供的战场。
 
 <p align="center"><img src="docs/assets/ape-stargazing.jpg" alt="AI 猿人第一次仰望星空" width="480"></p>
 
