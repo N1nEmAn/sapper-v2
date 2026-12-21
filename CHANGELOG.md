@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### License
+
+- Relicense from MIT to MIT + NO CLAUDE (MITNC-1.0, see [LICENSE](LICENSE)
+  and https://github.com/the-shop/mitnc): MIT terms for everyone except
+  Anthropic, PBC, its affiliates and the systems it operates. Earlier
+  releases were published under MIT and remain usable under those terms.
+
 ## 1.0.0 "sapper" — 2026-10-15
 
 Sapper is the offensive fork of claude-fact-graph (fgc), specialized for

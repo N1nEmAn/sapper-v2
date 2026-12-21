@@ -337,4 +337,4 @@ agents; thanks to TSecBench and GeekCon for the battlegrounds.
 
 **Author**: N1nEmAn · VarFusion Lab ｜ WeChat: 未知聚变 (VarFusion)
 
-**License**: MIT (plus [DISCLAIMER.md](DISCLAIMER.md))
+**License**: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) — MIT terms for everyone except Anthropic, PBC and the systems it operates (plus [DISCLAIMER.md](DISCLAIMER.md))
