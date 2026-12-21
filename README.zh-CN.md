@@ -233,4 +233,4 @@ docker load < sapper-v18-mixed.tar.gz
 
 **作者**：N1nEmAn · 未知聚变实验室（VarFusion Lab）｜公众号：未知聚变
 
-**License**：MIT（附加 [DISCLAIMER.md](DISCLAIMER.md)）
+**License**：[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)——对所有人按 MIT 条款授权，但排除 Anthropic, PBC 及其运营的系统（附加 [DISCLAIMER.md](DISCLAIMER.md)）
