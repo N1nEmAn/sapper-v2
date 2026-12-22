@@ -1,5 +1,7 @@
 # sapper-v2 — The Autonomous Pentest Legion
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 <p align="center"><img src="docs/assets/banner.jpg" alt="sapper-v2 — the Nüwa Test: the first time an AI ape looked up at the stars (80.18/100 champion)" width="860"></p>
 
 > **Champion** of the 3rd Tencent Cloud Intelligent Attack-Defense Challenge online qualifier
