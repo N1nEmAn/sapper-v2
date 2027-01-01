@@ -13,7 +13,7 @@
 
 📖 **[设计原理详解（公众号长文）](https://mp.weixin.qq.com/s/nibHYWmDTf6TkNhPhtvFdw)**——女娲测试、三能力基座、18 版迭代、涌现行为、示踪剂提案的完整阐述。
 
-[English](README.md) | **中文**
+[English](README.md) | **中文** · [Sapper-v2 与 ARTEX 得分对比](#sapper-v2-vs-artex)
 
 **⚠️ 仅限授权安全测试用途——见 [DISCLAIMER.md](DISCLAIMER.md)。**
 
@@ -145,6 +145,26 @@ nvwabase status                          # 看板与可干前沿
 
 ## 五、战绩与涌现
 
+### Sapper-v2 vs ARTEX
+
+| 赛事或评测 | Sapper-v2 | ARTEX | 领先分数 |
+|---|---:|---:|---:|
+| [腾讯云第三届智能攻防挑战赛线上赛][tch3-scores] | **80.18** | 61.54（ARTEX²） | +18.64 |
+| [TSecBench 朝阳区赛事活动榜][chaoyang-scores] | **91.30**（Sapper-v2-Flash） | 27.33 | +63.97 |
+| BCTF 同题集、同计分规则 | **82.55**（团队自测） | [67.83（百度 Agent+）][agent-plus-scores] | +14.72 |
+
+前两行按各自赛事榜单上的参赛名称和得分列出。朝阳榜冠军由外部选手使用 **Sapper-v2-Flash** 取得。
+
+[tch3-scores]: https://tsecbench.zc.tencent.com/api/v1/leaderboard?set_id=tch3&page_size=100
+[chaoyang-scores]: https://tsecbench.zc.tencent.com/api/v1/leaderboard?set_id=bs-31706b21dd08
+[agent-plus-scores]: https://tsecbench.zc.tencent.com/api/v1/leaderboard?set_id=8
+
+### BCTF 评测——赛后团队自测（2026 年 10 月）
+
+我们使用与 8 月比赛时同一能力档次的模型，直接运行原比赛镜像，未针对题集或运行日志做专项调优。经 BCTF 项目维护者确认，双方使用相同的题集和计分规则。两次评测时间不同，**82.55 分为团队赛后自测成绩**，不计入正式比赛排名。
+
+### 腾讯云线上赛：与第二名的 Token 用量对比
+
 <p align="center"><img src="docs/assets/token-comparison.jpg" alt="token 消耗对比：10 亿 vs 第二名 45 亿" width="720"></p>
 
 | 队伍 | 分数 | flag | token |
@@ -165,18 +185,6 @@ nvwabase status                          # 看板与可干前沿
 多阶段长链渗透（行业报告称成功率仅 29.5% 的题型）被整族打穿。全过程见 [BATTLE-REPORT.md](BATTLE-REPORT.md)。
 
 <p align="center"><img src="docs/assets/score-curve.jpg" alt="实时分数曲线：sapper-v2 的爬升轨迹" width="720"></p>
-
-### BCTF 评测——赛后团队自测（2026 年 10 月）
-
-经 BCTF 项目维护者确认，按同一 BCTF 题集和计分规则，sapper-v2 在 2026 年 10 月的赛后团队自测中取得 **82.55 分**，高于 ARTEX 在百度 Agent+ 实战靶场取得的 **67.83 分**，领先 **14.72 分**。
-
-| 运行 | 分数 |
-|---|---|
-| **sapper-v2**——赛后团队自测，2026 年 10 月 | **82.55** |
-| ARTEX——百度 Agent+ 实战靶场 | 67.83 |
-| 领先 | **+14.72** |
-
-测试条件：使用与 8 月比赛时同一能力档次的模型，直接运行原比赛镜像，配置未经针对该题集或运行日志的专项调试。82.55 为**赛后团队自测**成绩，非比赛正式成绩；领先结论仅限本次 BCTF 评测。
 
 ## 六、快速开始
 

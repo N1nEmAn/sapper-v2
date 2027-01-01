@@ -13,7 +13,7 @@
 
 📖 **[Full design article (WeChat, in Chinese)](https://mp.weixin.qq.com/s/nibHYWmDTf6TkNhPhtvFdw)** — the Nüwa Test, the three-capability foundation, 18 iterations, emergence, and the taggant proposal.
 
-**English** | [中文](README.zh-CN.md)
+**English** | [中文](README.zh-CN.md) · [Sapper-v2 vs ARTEX: scores](#sapper-v2-vs-artex)
 
 **⚠️ AUTHORIZED SECURITY TESTING ONLY — see [DISCLAIMER.md](DISCLAIMER.md).**
 
@@ -213,6 +213,31 @@ retrospective)
 
 ## 5. Results & Emergence
 
+### Sapper-v2 vs ARTEX
+
+| Event or evaluation | Sapper-v2 | ARTEX | Lead (points) |
+|---|---:|---:|---:|
+| [Tencent Cloud online qualifier][tch3-scores] | **80.18** | 61.54 (ARTEX²) | +18.64 |
+| [TSecBench · Chaoyang][chaoyang-scores] | **91.30** (Sapper-v2-Flash) | 27.33 | +63.97 |
+| BCTF, same tasks and scoring | **82.55** (team self-test) | [67.83 (Baidu Agent+)][agent-plus-scores] | +14.72 |
+
+The first two rows use the agent names and scores on each event leaderboard.
+An independent entrant won the Chaoyang event with **Sapper-v2-Flash**.
+
+[tch3-scores]: https://tsecbench.zc.tencent.com/api/v1/leaderboard?set_id=tch3&page_size=100
+[chaoyang-scores]: https://tsecbench.zc.tencent.com/api/v1/leaderboard?set_id=bs-31706b21dd08
+[agent-plus-scores]: https://tsecbench.zc.tencent.com/api/v1/leaderboard?set_id=8
+
+### BCTF — post-competition self-test (October 2026)
+
+Our team ran the original competition image without tuning it for the BCTF
+tasks or run logs, using models in the same capability tier as in August.
+The BCTF maintainers confirmed that the tasks and scoring rules matched.
+The runs took place at different times. Our **82.55** is a team self-test,
+not an official competition score.
+
+### Tencent Cloud: token usage vs the runner-up
+
 <p align="center"><img src="docs/assets/token-comparison.jpg" alt="Token comparison: 1B vs the runner-up's 4.5B" width="720"></p>
 
 | Team | Score | Flags | Tokens |
@@ -245,25 +270,6 @@ Multi-stage deep-dive chains (an industry report puts their success rate at
 [BATTLE-REPORT.md](BATTLE-REPORT.md).
 
 <p align="center"><img src="docs/assets/score-curve.jpg" alt="Live score curve: sapper-v2's climb" width="720"></p>
-
-### BCTF — post-competition self-test (October 2026)
-
-On the same BCTF question set and scoring rules, as confirmed by the BCTF
-maintainers, sapper-v2 scored **82.55** in our team's post-competition
-self-test — **14.72 points ahead of ARTEX's 67.83** on the Baidu Agent+
-live-fire range.
-
-| Run | Score |
-|---|---|
-| **sapper-v2** — post-competition self-test, October 2026 | **82.55** |
-| ARTEX — Baidu Agent+ live-fire range | 67.83 |
-| Lead | **+14.72** |
-
-Conditions: models in the same capability tier as those used in the August
-competition; the original competition image run directly; no tuning specific
-to this question set or to run logs. 82.55 is a **team self-test after the
-competition**, not an official result, and the lead holds for this BCTF
-evaluation only.
 
 ## 6. Quick Start
 
